@@ -1,1 +1,35 @@
-<!doctype html><html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"/><title>UptimeRobot</title><script src="./config.js"></script><link href="./static/css/main.6c639018.css" rel="stylesheet"></head><body><div id="app"></div><script src="./static/js/main.a0318402.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="站点状态监控">
+<title>站点状态</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-main">
+      <h1>站点状态</h1>
+      <p class="sub" id="sub">正在读取最新状态…</p>
+    </div>
+    <div class="hero-side">
+      <div class="pills" id="pills"></div>
+      <div class="actions">
+        <button class="btn" id="refresh" title="重新读取">刷新</button>
+        <button class="btn" id="theme" title="切换主题">主题</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="grid" id="grid" aria-live="polite"></div>
+
+  <footer class="foot">
+    <span id="foot-meta">数据来源 UptimeRobot · 每 15 分钟更新</span>
+  </footer>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
